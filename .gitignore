@@ -1,0 +1,41 @@
+# Swift / Xcode build products
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Local application and release artifacts
+dist/
+release/
+*.dmg
+*.zip
+
+# macOS metadata
+.DS_Store
+
+# Local tooling and agent-only working files
+.codex/
+.agents/
+.impeccable/
+.mirasim/
+PRODUCT.md
+DESIGN.md
+
+# Local configuration, credentials, and signing material
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+notarytool-profile*
+
+# Temporary files
+*.log
+*.tmp
+*.swp
+*~
