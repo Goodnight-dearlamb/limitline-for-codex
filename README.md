@@ -19,6 +19,20 @@
 > [!IMPORTANT]
 > Limitline 是独立的社区工具，与 OpenAI 没有隶属、赞助或背书关系。Codex app-server 与系统模态 Touch Bar 接口都可能随 Codex 或 macOS 更新而变化。
 
+## 界面预览
+
+<p align="center">
+  <img src="docs/limitline-desktop.png" width="720" alt="Limitline 菜单栏额度与桌面主面板">
+</p>
+
+<p align="center"><sub>菜单栏额度提示与完整桌面主面板</sub></p>
+
+<p align="center">
+  <img src="docs/limitline-touch-bar.png" width="100%" alt="Limitline 在真实 Touch Bar 上展示的额度与 Token 数据">
+</p>
+
+<p align="center"><sub>真实 Touch Bar：剩余额度、重置时间与 Token 活动一行完整展示</sub></p>
+
 ## 一眼能看到什么
 
 | 位置 | 展示内容 |
